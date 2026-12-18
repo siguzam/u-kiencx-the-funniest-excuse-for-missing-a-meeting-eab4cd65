@@ -14,6 +14,8 @@ def check(text):
     assert text.strip() == text
     assert text.endswith(".")
     assert text.count(".") == 1
+    assert "  " not in text
+    assert text[0].isupper()
     return text
 
 
